@@ -1,5 +1,4 @@
 baseURL = "https://leorouleau.com/"
-locale = "en-us"
 title = "Leo Rouleau"
 
 [params]
