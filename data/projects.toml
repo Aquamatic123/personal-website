@@ -1,0 +1,17 @@
+[[items]]
+  name = "Haiku OS Devices Manager (GSoC 2026)"
+  url = "https://www.haiku-os.org/blog/aquamatic123/2026-08-21_gsoc_2026_expanding_the_functionality_of_the_haiku_devices_application_-_final_report/"
+  stack = "C++ / Haiku API"
+  summary = "Worked on Haiku's Devices application."
+
+[[items]]
+  name = "clox"
+  url = "https://github.com/Aquamatic123/clox"
+  stack = "C"
+  summary = "Bytecode virtual machine and compiler implemented in C."
+
+[[items]]
+  name = "jlox"
+  url = "https://github.com/Aquamatic123/jlox"
+  stack = "Java"
+  summary = "Tree-walk interpreter for the Lox language."

@@ -1,0 +1,49 @@
+{{ define "main" }}
+  <section class="intro">
+    <p class="subtitle">{{ site.Params.subtitle }}</p>
+    <div class="primary-links">
+      <a class="link-btn" href="{{ site.Params.github }}" target="_blank" rel="noreferrer">GitHub</a>
+      <a class="link-btn" href="{{ site.Params.linkedin }}" target="_blank" rel="noreferrer">LinkedIn</a>
+      <a class="link-btn" href="{{ site.Params.cv }}" target="_blank" rel="noreferrer">Resume / CV</a>
+    </div>
+  </section>
+
+  {{ with hugo.Data.projects.items }}
+  <section class="section">
+    <div class="section-header">
+      <h2>Projects</h2>
+    </div>
+    {{ range . }}
+      <div class="project-item">
+        <div class="project-title-row">
+          <a class="project-name" href="{{ .url }}" target="_blank" rel="noreferrer">{{ .name }}</a>
+          {{ with .stack }}<span class="project-stack">{{ . }}</span>{{ end }}
+        </div>
+        <p class="project-summary">{{ .summary }}</p>
+      </div>
+    {{ end }}
+  </section>
+  {{ end }}
+
+  <section class="section">
+    {{ $posts := where site.RegularPages "Section" "writing" }}
+    <div class="section-header">
+      <h2>Writing</h2>
+      {{ if gt (len $posts) 5 }}
+        <a href="/writing/">All posts &rarr;</a>
+      {{ end }}
+    </div>
+    {{ if $posts }}
+      <ul class="entry-list">
+        {{ range first 5 $posts }}
+          <li class="entry-item">
+            <span class="entry-meta">{{ .Date.Format "2006-01-02" }}</span>
+            <a class="entry-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
+          </li>
+        {{ end }}
+      </ul>
+    {{ else }}
+      <p class="muted-note">No posts yet.</p>
+    {{ end }}
+  </section>
+{{ end }}

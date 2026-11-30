@@ -1,0 +1,21 @@
+{{ define "main" }}
+  <div class="post-header">
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.description }}
+      <p class="subtitle">{{ . }}</p>
+    {{ end }}
+  </div>
+
+  {{ if .Pages }}
+    <ul class="entry-list">
+      {{ range .Pages }}
+        <li class="entry-item">
+          <span class="entry-meta">{{ .Date.Format "2006-01-02" }}</span>
+          <a class="entry-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
+        </li>
+      {{ end }}
+    </ul>
+  {{ else }}
+    <p class="muted-note">No posts published yet.</p>
+  {{ end }}
+{{ end }}

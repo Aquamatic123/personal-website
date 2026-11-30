@@ -1,0 +1,23 @@
+baseURL = "https://leorouleau.com/"
+locale = "en-us"
+title = "Leo Rouleau"
+
+[params]
+  description = "Software Engineering Student @ Polytechnique Montréal"
+  subtitle = "Software Engineering Student @ Polytechnique Montréal"
+  github = "https://github.com/Aquamatic123"
+  linkedin = "https://www.linkedin.com/in/leo-rouleau-364374302/"
+  cv = "/CV_LEO_ROULEAU_1.pdf"
+
+[markup]
+  [markup.highlight]
+    style = "github"
+    noClasses = false
+    lineNos = false
+    tabWidth = 4
+
+[menu]
+  [[menu.main]]
+    name = "Writing"
+    url = "/writing/"
+    weight = 1
